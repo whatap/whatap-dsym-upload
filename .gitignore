@@ -1,0 +1,30 @@
+.env
+.env.*
+*.token
+*.key
+*.pem
+
+# macOS
+.DS_Store
+
+# Xcode build artifacts (in case used alongside real project)
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+
+# dSYM and archives (shouldn't be committed)
+*.dSYM/
+*.dSYM.zip
+*.xcarchive/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/test_output
+fastlane/README.md
+
+# Editor
+.idea/
+.vscode/
+*.swp
